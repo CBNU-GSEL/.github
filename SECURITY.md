@@ -1,29 +1,17 @@
 # Security Policy
 
-This is the org-wide default. A repository with its own `SECURITY.md`
-overrides this one for that repository.
+Use the affected repository's security policy when it has one.
 
-## Reporting a Vulnerability
+## Reporting
 
-Report a suspected vulnerability privately through GitHub's built-in
-reporting on the affected repository: **Security** tab → **Report a
-vulnerability** (private vulnerability reporting / Security Advisories).
-This reaches maintainers without disclosing the issue publicly.
+When the repository offers **Security** → **Report a vulnerability**, use
+that private reporting form. Otherwise, use the contact published on the
+[lab website](https://gsel.xyz/). Do not open a public issue for a suspected
+vulnerability.
 
-If the affected repository does not have private vulnerability reporting
-enabled, or you're unsure which repository is affected, use the contact
-route listed at [gsel.xyz](https://gsel.xyz).
+Report exposed credentials or accidentally published sensitive information
+through the same private route. Identify the affected location without
+copying a live secret.
 
-Do not open a public issue for a suspected vulnerability.
-
-## What Not to Report Here
-
-This process is for vulnerabilities in code or configuration we publish.
-It is not the place to report exposed credentials, infrastructure hosts, or
-other sensitive material accidentally committed to a repository — see that
-repository's own security documentation, or contact a maintainer directly,
-so exposure can be handled and rotated without adding to the public record.
-
-## Scope
-
-Applies to all repositories under the CBNU-GSEL organization.
+Include the affected version, impact, and reproduction steps. Keep sensitive
+attachments out of public issues and PRs.

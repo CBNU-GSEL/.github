@@ -51,11 +51,11 @@ individual is officially representing the community in public spaces.
 
 ## Enforcement
 
-Report unacceptable behavior by direct message to a CBNU-GSEL organization
-owner on GitHub (see the [organization member list](https://github.com/orgs/CBNU-GSEL/people)),
-or through the contact route listed at [gsel.xyz](https://gsel.xyz). All
-complaints will be reviewed and investigated promptly and fairly, and all
-reporters' identities kept confidential.
+Report unacceptable behavior privately using the contact published on the
+[lab website](https://gsel.xyz/). Do not include personal details in a public
+issue. Maintainers review reports fairly and limit disclosure to people
+needed to investigate and respond. Responses may include removing content,
+restricting participation, or excluding a participant from community spaces.
 
 ## Attribution
 

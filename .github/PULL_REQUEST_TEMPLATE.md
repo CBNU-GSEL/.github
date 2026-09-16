@@ -1,17 +1,11 @@
-<!--
-Use only the sections below. Fold anything else into the closest of the
-three. See the org CONTRIBUTING.md "Writing policy" section.
--->
-
 ## Summary
 
-<!-- What changed and why. -->
+<!-- What changed and why; linked issues and whether each is closed or partially addressed. -->
 
 ## Validation
 
-<!-- How you confirmed it works: commands run, tests, manual checks. -->
+<!-- Checks performed, results, and validation limits. -->
 
 ## Dependency / Deployment
 
-<!-- Only if applicable: other PRs this depends on or unblocks, merge
-     order, required operator/manual steps, or follow-up repin/deploy. -->
+<!-- Remove this section when inapplicable. Otherwise list dependencies, merge order, and deployment steps. -->

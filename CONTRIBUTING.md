@@ -1,47 +1,38 @@
 # Contributing to CBNU-GSEL
 
-This file is the org-wide default. A repository with its own
-`CONTRIBUTING.md` overrides this one for that repository.
+Use the affected repository's contribution guide when it has one.
 
-## Before you open a PR
+## Before opening a PR
 
-- Search open issues and PRs first; avoid duplicate work.
-- Keep a PR scoped to one change. Split unrelated fixes into separate PRs.
-- Match the target repository's existing tooling, formatting, and test
-  commands rather than introducing new ones.
+- Search existing issues and PRs.
+- Keep each PR scoped to one change.
+- Use the repository's formatting, tooling, and validation commands.
 
 ## Writing policy
 
-These rules apply across CBNU-GSEL repositories. They describe what belongs
-in each kind of writing, not a style to enforce by keyword-matching — reviewers
-apply judgment, and no automation rejects a PR for wording, identifiers, or
-examples that happen to match a banned term.
+- Comments explain algorithms, non-obvious invariants, external contracts,
+  or compatibility constraints. Do not restate the adjacent code.
+- Docstrings document public APIs or non-obvious semantics.
+- Give each Markdown document one purpose. Link to related documents
+  instead of copying their content.
+- Give commits a direct subject. Add a body only when context is needed
+  beyond the subject and diff.
+- PRs use `Summary` and `Validation`. Add `Dependency / Deployment` only
+  when applicable. Include linked issues and whether the change closes or
+  partially addresses them in `Summary`. Report checks and validation limits
+  without repeating the diff or narrating review history.
 
-- **Code comments** — only for algorithms, non-obvious invariants, external
-  contracts (API/protocol shapes you don't control), and compatibility
-  constraints. Do not comment what the code already says through naming and
-  structure.
-- **Docstrings** — only for public API surfaces or semantics a caller cannot
-  infer from the signature. Internal helpers don't need one unless their
-  behavior is non-obvious.
-- **Markdown documents** — one document, one purpose. If a README starts
-  covering operator runbook steps and design rationale and a changelog, split
-  it.
-- **Commit messages** — a direct subject line describing the change. Add a
-  body only when the reviewer needs context the diff doesn't already give
-  them (why, not what).
-- **Pull request descriptions** — use the PR template: `Summary`,
-  `Validation`, and `Dependency`/`Deployment` only when applicable. Don't add
-  other top-level sections; fold anything else into the closest of the three.
+Apply these rules through review. Do not use broad banned-word matching
+that rejects identifiers, quoted text, or examples.
 
-## Security-sensitive content
+## Public-safe content
 
-Never commit real credentials, tokens, kubeconfigs, private keys, internal
-hostnames/addresses, or other infrastructure topology to any repository,
-issue, PR, or comment — public or private. See a repository's own
-`SECURITY.md` for specifics where one exists.
+Never commit credentials, tokens, kubeconfigs, or private keys. Keep internal
+hosts, addresses, topology, and non-public contacts out of public files,
+issues, and PRs. Follow the repository's security policy for private
+operational documentation.
 
-## Code of Conduct
-
-Participation in any CBNU-GSEL repository is governed by the
-[Code of Conduct](CODE_OF_CONDUCT.md).
+Report suspected exposure through the
+[security reporting route](https://github.com/CBNU-GSEL/.github/blob/main/SECURITY.md).
+Participation follows the
+[Code of Conduct](https://github.com/CBNU-GSEL/.github/blob/main/CODE_OF_CONDUCT.md).

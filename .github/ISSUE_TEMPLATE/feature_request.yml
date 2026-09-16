@@ -1,7 +1,11 @@
 name: Feature request
 description: Propose a change or addition to a CBNU-GSEL repository.
-labels: [enhancement]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include credentials or private infrastructure details.
+        Report vulnerabilities or exposure through the [security policy](https://github.com/CBNU-GSEL/.github/blob/main/SECURITY.md).
   - type: textarea
     id: problem
     attributes:

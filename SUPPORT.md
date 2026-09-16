@@ -1,21 +1,12 @@
 # Support
 
-This is the org-wide default. A repository with its own `SUPPORT.md`
-overrides this one for that repository.
+- For a repository bug or usage question, search its existing issues before
+  opening an issue there. Follow its support guide when one exists.
+- For general lab questions, use the contact published on the
+  [lab website](https://gsel.xyz/).
+- For suspected vulnerabilities or credential exposure, follow the
+  [security policy](https://github.com/CBNU-GSEL/.github/blob/main/SECURITY.md).
 
-## Getting Help
-
-- **Bug or a specific repository's behavior** — open an issue in that
-  repository using the appropriate issue form.
-- **General questions about the lab or its work** — see
-  [gsel.xyz](https://gsel.xyz).
-
-## Before Opening an Issue
-
-Search existing issues in the repository first. If you're not sure which
-repository a question belongs to, open it on the repository closest to the
-topic; a maintainer will redirect it if needed.
-
-This organization does not provide a guaranteed response time; most
-repositories here are research and internal-infrastructure projects
-maintained on a best-effort basis.
+Include only public-safe details in public issues. Omit credentials and
+internal infrastructure details. Support is best effort; no response time
+is guaranteed.
