@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: General question about the lab
+    url: https://gsel.xyz
+    about: For questions not specific to a repository's code.

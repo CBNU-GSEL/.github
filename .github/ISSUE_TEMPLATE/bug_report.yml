@@ -1,0 +1,24 @@
+name: Bug report
+description: Something in a CBNU-GSEL repository isn't working as expected.
+labels: [bug]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Environment / version
+      description: Repository, branch or tag, and anything else relevant. Do not include hostnames, credentials, or other internal infrastructure details.
+    validations:
+      required: false
